@@ -11,4 +11,4 @@ def maxority(nums):
             hash_map[num] = 1
     return max(hash_map, key=hash_map.get)
 
-print(maxority(nums))    
+print(maxority(nums)) 
